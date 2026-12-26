@@ -1,0 +1,19 @@
+# Build & binary artifacts
+loader/target/
+build/
+*.win
+*.dll
+*.exe
+*.pdb
+*.log
+
+# Local research / extracted game dumps & personal backups (DO NOT COMMIT)
+research/
+backup_saves_DO_NOT_COMMIT/
+*.ini
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
